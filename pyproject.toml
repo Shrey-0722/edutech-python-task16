@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flask_student_api"
+version = "1.0.0"
+description = "A professionally packaged Flask REST API for Edutech Solution Python Internship"
+readme = "README.md"
+authors = [
+    { name = "Shrey", email = "shrey@example.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Framework :: Flask",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "Flask>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "flake8>=7.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
